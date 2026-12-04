@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="card">
+        <p id="message" class="message" role="alert" hidden></p>
+
+        <!-- Login / Register -->
+        <section id="auth-view" hidden>
+            <h1 id="auth-title">Login</h1>
+            <form id="auth-form" class="stack">
+                <input id="username" placeholder="Username" autocomplete="username" required>
+                <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+                <button id="auth-submit" type="submit">Login</button>
+            </form>
+            <p class="switch">
+                <span id="switch-text">Belum punya akun?</span>
+                <button id="switch-mode" type="button" class="link">Register</button>
+            </p>
+        </section>
+
+        <!-- To-Do -->
+        <section id="todo-view" hidden>
+            <header>
+                <h1>To-Do <span id="user-name"></span></h1>
+                <button id="logout" type="button" class="link">Logout</button>
+            </header>
+            <form id="todo-form" class="row">
+                <input id="todo-title" placeholder="Tugas baru..." maxlength="255" required>
+                <button type="submit">Tambah</button>
+            </form>
+            <ul id="todo-list"></ul>
+            <p id="empty" hidden>Belum ada tugas.</p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Hanya dipakai kalau backend dijalankan dengan Apache
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1

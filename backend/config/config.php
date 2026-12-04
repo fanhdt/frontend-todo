@@ -9,6 +9,7 @@ const DB_PASS = '';
 const ALLOWED_ORIGINS = [
     'http://localhost:5500',
     'http://127.0.0.1:5500',
+    'https://todo-app-tes.netlify.app'
 ];
 
 const TOKEN_DAYS         = 7;  // masa berlaku token
